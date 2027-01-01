@@ -18,7 +18,7 @@ markdown-it-py==3.0.0
 matplotlib==3.10.9
 mdurl==0.1.2
 msgpack==1.2.3
-mypy==1.18.2
+mypy==2.5.0
 mypy-extensions==1.1.0
 neurokit2==0.2.12
 numpy<2
