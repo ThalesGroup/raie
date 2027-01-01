@@ -44,7 +44,7 @@ rich==14.1.0
 scipy==1.15.2
 semantic-version==2.10.0
 setuptools==84.1.0
-six==1.16.0
+six==1.17.0
 sleepecg
 snowballstemmer==2.2.0
 sortedcontainers==2.4.0
